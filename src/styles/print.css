@@ -1,0 +1,9 @@
+@media print{
+  @page{size:A5;margin:12mm}
+  body{background:#fff!important}
+  body *{visibility:hidden!important}
+  .ticket-card,.ticket-card *{visibility:visible!important}
+  .ticket-card{position:absolute;inset:0;margin:auto;border:1.5px dashed #000;box-shadow:none;animation:none;width:100%;color:#111}
+  .ticket-card__number{color:#000!important}
+  .no-print{display:none!important}
+}
